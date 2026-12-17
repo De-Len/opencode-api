@@ -1,0 +1,14 @@
+services:
+  opencode-api:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      OPENCODE_URL: http://host.docker.internal:4096
+      OPENCODE_SERVER_PASSWORD: ${OPENCODE_SERVER_PASSWORD:-}
+      API_TOKEN: ${API_TOKEN:-}
+      OPENCODE_AUTOSTART: "false"
+      CORS_ORIGIN: ${CORS_ORIGIN:-*}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

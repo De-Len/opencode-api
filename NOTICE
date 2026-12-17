@@ -1,0 +1,10 @@
+opencode-api
+
+This repository is an independent API gateway. It is not affiliated with,
+endorsed by, or maintained by the OpenCode team.
+
+OpenCode itself is a separate MIT-licensed project:
+https://github.com/anomalyco/opencode
+
+This repository contains no OpenCode source code. It communicates with an
+OpenCode v2 server over the public HTTP API.

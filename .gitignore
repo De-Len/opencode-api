@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/
+.opencode-api/
+*.log
+.DS_Store
+coverage/
