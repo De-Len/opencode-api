@@ -55,13 +55,17 @@ npm install
 cp .env.example .env
 ```
 
-Запустите сервер OpenCode v2:
+Установите CLI OpenCode v2 один раз, затем запустите сервер:
 
 ```bash
+npm i -g @opencode/cli@latest
 opencode serve --port 4096
 # при необходимости:
 # OPENCODE_SERVER_PASSWORD=secret opencode serve --port 4096
 ```
+
+Если команда `opencode` не найдена, CLI не установлен или в `PATH` остался
+старый 1.x. Установите `@opencode/cli` и проверьте `opencode --version`.
 
 Запустите шлюз:
 

@@ -59,12 +59,16 @@ npm install
 cp .env.example .env
 ```
 
-Start the OpenCode v2 server in another terminal:
+Install the OpenCode v2 CLI once, then start the server in another terminal:
 
 ```bash
+npm i -g @opencode/cli@latest
 opencode serve --port 4096
 # optional: OPENCODE_SERVER_PASSWORD=secret opencode serve --port 4096
 ```
+
+If `opencode` is not found, the CLI is not installed or an old 1.x binary is on
+`PATH`. Install `@opencode/cli` as above and check `opencode --version`.
 
 Then start the gateway:
 
