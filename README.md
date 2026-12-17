@@ -1,5 +1,7 @@
 # opencode-api
 
+[![CI](https://github.com/De-Len/opencode-api/actions/workflows/ci.yml/badge.svg)](https://github.com/De-Len/opencode-api/actions/workflows/ci.yml)
+
 A stable, documented REST API around **OpenCode v2**, so the capabilities of the
 OpenCode desktop app can be used from your own application.
 
